@@ -1,0 +1,4342 @@
+{
+  "data": {
+    "networkId": "0afbe152-446f-437c-98b9-5c897cfcb411",
+    "networkName": "Network",
+    "scenarioName": "Scenario",
+    "isPerformed_PF": false,
+    "createTime": "2024-06-24T07:43:09.579Z",
+    "frequency_Hz": "50",
+    "base_MVA": "100",
+    "base_kV": "22",
+    "maxVoltage_pu": "1.06",
+    "minVoltage_pu": "0.94",
+    "minPowerFactor": "0.85"
+  },
+  "nodes": {
+    "1-1": {
+      "name": "1-1",
+      "parent_substation": "1-1",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.398482493782120",
+      "longitude": "103.90587206730700",
+      "transformers": [
+        "1T"
+      ],
+      "assets": []
+    },
+    "3-2": {
+      "name": "3-2",
+      "parent_substation": "3-2",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3980711070718300",
+      "longitude": "103.9048320711730",
+      "transformers": [
+        "2T"
+      ],
+      "assets": []
+    },
+    "4-3": {
+      "name": "4-3",
+      "parent_substation": "4-3",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3969267036355300",
+      "longitude": "103.90779493784200",
+      "transformers": [
+        "3T"
+      ],
+      "assets": []
+    },
+    "5-4": {
+      "name": "5-4",
+      "parent_substation": "5-4",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3957748199022000",
+      "longitude": "103.90628731754700",
+      "transformers": [
+        "4T"
+      ],
+      "assets": []
+    },
+    "6-5": {
+      "name": "6-5",
+      "parent_substation": "6-5",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3934934900369500",
+      "longitude": "103.90852443151100",
+      "transformers": [
+        "5T"
+      ],
+      "assets": []
+    },
+    "7-6": {
+      "name": "7-6",
+      "parent_substation": "7-6",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3954681494353400",
+      "longitude": "103.90960931956500",
+      "transformers": [
+        "6T"
+      ],
+      "assets": []
+    },
+    "8-7": {
+      "name": "8-7",
+      "parent_substation": "8-7",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.395086681271590",
+      "longitude": "103.90893594077300",
+      "transformers": [
+        "7T"
+      ],
+      "assets": []
+    },
+    "9-8": {
+      "name": "9-8",
+      "parent_substation": "9-8",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3941891088396500",
+      "longitude": "103.91101967401100",
+      "transformers": [
+        "8T"
+      ],
+      "assets": []
+    },
+    "10-9": {
+      "name": "10-9",
+      "parent_substation": "10-9",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3923790034711500",
+      "longitude": "103.90948212577000",
+      "transformers": [
+        "9T"
+      ],
+      "assets": []
+    },
+    "11-10": {
+      "name": "11-10",
+      "parent_substation": "11-10",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3901350692435500",
+      "longitude": "103.91177161365600",
+      "transformers": [
+        "10T"
+      ],
+      "assets": []
+    },
+    "12-11": {
+      "name": "12-11",
+      "parent_substation": "12-11",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3901350692435500",
+      "longitude": "103.91177161365600",
+      "transformers": [
+        "11T"
+      ],
+      "assets": []
+    },
+    "13-12": {
+      "name": "13-12",
+      "parent_substation": "13-12",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3921284309010200",
+      "longitude": "103.91341016871600",
+      "transformers": [
+        "12T"
+      ],
+      "assets": []
+    },
+    "14-13": {
+      "name": "14-13",
+      "parent_substation": "14-13",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.393037223762280",
+      "longitude": "103.9124075825150",
+      "transformers": [
+        "13T"
+      ],
+      "assets": []
+    },
+    "15-14": {
+      "name": "15-14",
+      "parent_substation": "15-14",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.394263906548440",
+      "longitude": "103.911034637978",
+      "transformers": [
+        "14T"
+      ],
+      "assets": []
+    },
+    "16-15": {
+      "name": "16-15",
+      "parent_substation": "16-15",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3908793076498300",
+      "longitude": "103.91255722223400",
+      "transformers": [
+        "15T"
+      ],
+      "assets": []
+    },
+    "17-16": {
+      "name": "17-16",
+      "parent_substation": "17-16",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3926407956246900",
+      "longitude": "103.91365707426000",
+      "transformers": [
+        "16T"
+      ],
+      "assets": []
+    },
+    "18-17": {
+      "name": "18-17",
+      "parent_substation": "18-17",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4001990976030400",
+      "longitude": "103.90613019582600",
+      "transformers": [
+        "17T"
+      ],
+      "assets": []
+    },
+    "19-18": {
+      "name": "19-18",
+      "parent_substation": "19-18",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4020316361850700",
+      "longitude": "103.90654544608100",
+      "transformers": [
+        "18T"
+      ],
+      "assets": []
+    },
+    "20-19": {
+      "name": "20-19",
+      "parent_substation": "20-19",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3994885210326300",
+      "longitude": "103.90698314229600",
+      "transformers": [
+        "19T"
+      ],
+      "assets": []
+    },
+    "21-20": {
+      "name": "21-20",
+      "parent_substation": "21-20",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4009769917068500",
+      "longitude": "103.90817651915400",
+      "transformers": [
+        "20T"
+      ],
+      "assets": []
+    },
+    "22-21": {
+      "name": "22-21",
+      "parent_substation": "22-21",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3999747050251200",
+      "longitude": "103.90795580055000",
+      "transformers": [
+        "21T"
+      ],
+      "assets": []
+    },
+    "23-22": {
+      "name": "23-22",
+      "parent_substation": "23-22",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3981720838304500",
+      "longitude": "103.90869651719400",
+      "transformers": [
+        "22T"
+      ],
+      "assets": []
+    },
+    "24-23": {
+      "name": "24-23",
+      "parent_substation": "24-23",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3993090068778800",
+      "longitude": "103.90969536240100",
+      "transformers": [
+        "23T"
+      ],
+      "assets": []
+    },
+    "25-24": {
+      "name": "25-24",
+      "parent_substation": "25-24",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3967883280454700",
+      "longitude": "103.91034629522300",
+      "transformers": [
+        "24T"
+      ],
+      "assets": []
+    },
+    "26-25": {
+      "name": "26-25",
+      "parent_substation": "26-25",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3980150088751800",
+      "longitude": "103.91245621543800",
+      "transformers": [
+        "25T"
+      ],
+      "assets": []
+    },
+    "27-26": {
+      "name": "27-26",
+      "parent_substation": "27-26",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3955130280532500",
+      "longitude": "103.91177535462800",
+      "transformers": [
+        "26T"
+      ],
+      "assets": []
+    },
+    "28-27": {
+      "name": "28-27",
+      "parent_substation": "28-27",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3968257268246700",
+      "longitude": "103.913537362467",
+      "transformers": [
+        "27T"
+      ],
+      "assets": []
+    },
+    "29-28": {
+      "name": "29-28",
+      "parent_substation": "29-28",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3964218195884700",
+      "longitude": "103.912224273823",
+      "transformers": [
+        "28T"
+      ],
+      "assets": []
+    },
+    "30-29": {
+      "name": "30-29",
+      "parent_substation": "30-29",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3946154558074200",
+      "longitude": "103.9124075824830",
+      "transformers": [
+        "29T"
+      ],
+      "assets": []
+    },
+    "31-30": {
+      "name": "31-30",
+      "parent_substation": "31-30",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3937814613023500",
+      "longitude": "103.91440901389200",
+      "transformers": [
+        "30T"
+      ],
+      "assets": []
+    },
+    "32-31": {
+      "name": "32-31",
+      "parent_substation": "32-31",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3960328717994100",
+      "longitude": "103.91437534495200",
+      "transformers": [
+        "31T"
+      ],
+      "assets": []
+    },
+    "33-32": {
+      "name": "33-32",
+      "parent_substation": "33-32",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3950006639319800",
+      "longitude": "103.91548641995900",
+      "transformers": [
+        "32T"
+      ],
+      "assets": []
+    },
+    "34-33": {
+      "name": "34-33",
+      "parent_substation": "34-33",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3938450393692000",
+      "longitude": "103.914633473489",
+      "transformers": [
+        "33T"
+      ],
+      "assets": []
+    },
+    "35-34": {
+      "name": "35-34",
+      "parent_substation": "35-34",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3923453444867300",
+      "longitude": "103.91518714046400",
+      "transformers": [
+        "34T"
+      ],
+      "assets": []
+    },
+    "36-35": {
+      "name": "36-35",
+      "parent_substation": "36-35",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.394622935552360",
+      "longitude": "103.91679202658400",
+      "transformers": [
+        "35T"
+      ],
+      "assets": []
+    },
+    "37-36": {
+      "name": "37-36",
+      "parent_substation": "37-36",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4032171756268500",
+      "longitude": "103.90744328450200",
+      "transformers": [
+        "36T"
+      ],
+      "assets": []
+    },
+    "38-37": {
+      "name": "38-37",
+      "parent_substation": "38-37",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.403882872554600",
+      "longitude": "103.9080942172670",
+      "transformers": [
+        "37T"
+      ],
+      "assets": []
+    },
+    "39-38": {
+      "name": "39-38",
+      "parent_substation": "39-38",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4046420660105300",
+      "longitude": "103.9086404022300",
+      "transformers": [
+        "38T"
+      ],
+      "assets": []
+    },
+    "40-39": {
+      "name": "40-39",
+      "parent_substation": "40-39",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4016202501844400",
+      "longitude": "103.90911550831800",
+      "transformers": [
+        "39T"
+      ],
+      "assets": []
+    },
+    "41-40": {
+      "name": "41-40",
+      "parent_substation": "41-40",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4034864462994400",
+      "longitude": "103.91005449753700",
+      "transformers": [
+        "40T"
+      ],
+      "assets": []
+    },
+    "42-41": {
+      "name": "42-41",
+      "parent_substation": "42-41",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.400752599353370",
+      "longitude": "103.91004327453500",
+      "transformers": [
+        "41T"
+      ],
+      "assets": []
+    },
+    "43-42": {
+      "name": "43-42",
+      "parent_substation": "43-42",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4025290392334900",
+      "longitude": "103.91122916928400",
+      "transformers": [
+        "42T"
+      ],
+      "assets": []
+    },
+    "44-43": {
+      "name": "44-43",
+      "parent_substation": "44-43",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4016015507905200",
+      "longitude": "103.91250858885700",
+      "transformers": [
+        "43T"
+      ],
+      "assets": []
+    },
+    "45-44": {
+      "name": "45-44",
+      "parent_substation": "45-44",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4006104841047400",
+      "longitude": "103.91107204758200",
+      "transformers": [
+        "44T"
+      ],
+      "assets": []
+    },
+    "46-45": {
+      "name": "46-45",
+      "parent_substation": "46-45",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.399256648913990",
+      "longitude": "103.91262081862200",
+      "transformers": [
+        "45T"
+      ],
+      "assets": []
+    },
+    "47-46": {
+      "name": "47-46",
+      "parent_substation": "47-46",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3999335665961100",
+      "longitude": "103.91369074259200",
+      "transformers": [
+        "46T"
+      ],
+      "assets": []
+    },
+    "48-47": {
+      "name": "48-47",
+      "parent_substation": "48-47",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4009956911840600",
+      "longitude": "103.91343635507400",
+      "transformers": [
+        "47T"
+      ],
+      "assets": []
+    },
+    "49-48": {
+      "name": "49-48",
+      "parent_substation": "49-48",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3995595789200700",
+      "longitude": "103.91512728384000",
+      "transformers": [
+        "48T"
+      ],
+      "assets": []
+    },
+    "50-49": {
+      "name": "50-49",
+      "parent_substation": "50-49",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3987629850363100",
+      "longitude": "103.91633188355500",
+      "transformers": [
+        "49T"
+      ],
+      "assets": []
+    },
+    "51-50": {
+      "name": "51-50",
+      "parent_substation": "51-50",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3975176053240900",
+      "longitude": "103.91563979986800",
+      "transformers": [
+        "50T"
+      ],
+      "assets": []
+    },
+    "52-51": {
+      "name": "52-51",
+      "parent_substation": "52-51",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3979738706281500",
+      "longitude": "103.91420325858400",
+      "transformers": [
+        "51T"
+      ],
+      "assets": []
+    },
+    "53-52": {
+      "name": "53-52",
+      "parent_substation": "53-52",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3979177724382600",
+      "longitude": "103.91776842481900",
+      "transformers": [
+        "52T"
+      ],
+      "assets": []
+    },
+    "54-53": {
+      "name": "54-53",
+      "parent_substation": "54-53",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3969566232197700",
+      "longitude": "103.91934712379600",
+      "transformers": [
+        "53T"
+      ],
+      "assets": []
+    },
+    "55-54": {
+      "name": "55-54",
+      "parent_substation": "55-54",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.406639067105020",
+      "longitude": "103.90845266918700",
+      "transformers": [
+        "54T"
+      ],
+      "assets": []
+    },
+    "56-55": {
+      "name": "56-55",
+      "parent_substation": "56-55",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4056629476045900",
+      "longitude": "103.91062069273800",
+      "transformers": [
+        "55T"
+      ],
+      "assets": []
+    },
+    "57-56": {
+      "name": "57-56",
+      "parent_substation": "57-56",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4040831743841700",
+      "longitude": "103.91083588913700",
+      "transformers": [
+        "56T"
+      ],
+      "assets": []
+    },
+    "58-57": {
+      "name": "58-57",
+      "parent_substation": "58-57",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4027313756937100",
+      "longitude": "103.91262169814000",
+      "transformers": [
+        "57T"
+      ],
+      "assets": []
+    },
+    "59-58": {
+      "name": "59-58",
+      "parent_substation": "59-58",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.401636450303740",
+      "longitude": "103.91466124620300",
+      "transformers": [
+        "58T"
+      ],
+      "assets": []
+    },
+    "60-59": {
+      "name": "60-59",
+      "parent_substation": "60-59",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4005928992267400",
+      "longitude": "103.9162639776590",
+      "transformers": [
+        "59T"
+      ],
+      "assets": []
+    },
+    "61-60": {
+      "name": "61-60",
+      "parent_substation": "61-60",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4001208929043100",
+      "longitude": "103.91715688217300",
+      "transformers": [
+        "60T"
+      ],
+      "assets": []
+    },
+    "62-61": {
+      "name": "62-61",
+      "parent_substation": "62-61",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4013892089895500",
+      "longitude": "103.91684211726000",
+      "transformers": [
+        "61T"
+      ],
+      "assets": []
+    },
+    "63-62": {
+      "name": "63-62",
+      "parent_substation": "63-62",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.399790167305460",
+      "longitude": "103.91840309420500",
+      "transformers": [
+        "62T"
+      ],
+      "assets": []
+    },
+    "64-63": {
+      "name": "64-63",
+      "parent_substation": "64-63",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3983902021873100",
+      "longitude": "103.92003473264000",
+      "transformers": [
+        "63T"
+      ],
+      "assets": []
+    },
+    "65-64": {
+      "name": "65-64",
+      "parent_substation": "65-64",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.405841208584190",
+      "longitude": "103.91337003402300",
+      "transformers": [
+        "64T"
+      ],
+      "assets": []
+    },
+    "66-65": {
+      "name": "66-65",
+      "parent_substation": "66-65",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4039703289780800",
+      "longitude": "103.9158681650110",
+      "transformers": [
+        "65T"
+      ],
+      "assets": []
+    },
+    "67-66": {
+      "name": "67-66",
+      "parent_substation": "67-66",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4026483547565300",
+      "longitude": "103.91747225830600",
+      "transformers": [
+        "66T"
+      ],
+      "assets": []
+    },
+    "68-67": {
+      "name": "68-67",
+      "parent_substation": "68-67",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4010217506796400",
+      "longitude": "103.91953055725400",
+      "transformers": [
+        "67T"
+      ],
+      "assets": []
+    },
+    "69-68": {
+      "name": "69-68",
+      "parent_substation": "69-68",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3996624145993700",
+      "longitude": "103.92070056795700",
+      "transformers": [
+        "68T"
+      ],
+      "assets": []
+    },
+    "70-69": {
+      "name": "70-69",
+      "parent_substation": "70-69",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3985157436071000",
+      "longitude": "103.9225202652100",
+      "transformers": [
+        "69T"
+      ],
+      "assets": []
+    },
+    "71-70": {
+      "name": "71-70",
+      "parent_substation": "71-70",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.399796",
+      "longitude": "103.903743",
+      "transformers": [
+        "70T"
+      ],
+      "assets": []
+    },
+    "72-71": {
+      "name": "72-71",
+      "parent_substation": "72-71",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.398492",
+      "longitude": "103.903049",
+      "transformers": [
+        "71T"
+      ],
+      "assets": []
+    },
+    "73-72": {
+      "name": "73-72",
+      "parent_substation": "73-72",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3994030864042800",
+      "longitude": "103.90049925595400",
+      "transformers": [
+        "72T"
+      ],
+      "assets": []
+    },
+    "74-73": {
+      "name": "74-73",
+      "parent_substation": "74-73",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.3994030864042800",
+      "longitude": "103.90049925595400",
+      "transformers": [
+        "73T"
+      ],
+      "assets": []
+    },
+    "75-74": {
+      "name": "75-74",
+      "parent_substation": "75-74",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4011854607290400",
+      "longitude": "103.90149321440200",
+      "transformers": [
+        "74T"
+      ],
+      "assets": []
+    },
+    "76-75": {
+      "name": "76-75",
+      "parent_substation": "76-75",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4006636247287200",
+      "longitude": "103.90301117701300",
+      "transformers": [
+        "75T"
+      ],
+      "assets": []
+    },
+    "77-76": {
+      "name": "77-76",
+      "parent_substation": "77-76",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4000600081772000",
+      "longitude": "103.89863919439700",
+      "transformers": [
+        "76T"
+      ],
+      "assets": []
+    },
+    "78-77": {
+      "name": "78-77",
+      "parent_substation": "78-77",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.400795336517490",
+      "longitude": "103.89730386328700",
+      "transformers": [
+        "77T"
+      ],
+      "assets": []
+    },
+    "79-78": {
+      "name": "79-78",
+      "parent_substation": "79-78",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4022207950357300",
+      "longitude": "103.89750613038900",
+      "transformers": [
+        "78T"
+      ],
+      "assets": []
+    },
+    "80-79": {
+      "name": "80-79",
+      "parent_substation": "80-79",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4014759954357600",
+      "longitude": "103.89789113413500",
+      "transformers": [
+        "79T"
+      ],
+      "assets": []
+    },
+    "81-80": {
+      "name": "81-80",
+      "parent_substation": "81-80",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4014998071626800",
+      "longitude": "103.89941011041400",
+      "transformers": [
+        "80T"
+      ],
+      "assets": []
+    },
+    "82-81": {
+      "name": "82-81",
+      "parent_substation": "82-81",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4012292417869000",
+      "longitude": "103.89420213294300",
+      "transformers": [
+        "81T"
+      ],
+      "assets": []
+    },
+    "83-82": {
+      "name": "83-82",
+      "parent_substation": "83-82",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4012728471162400",
+      "longitude": "103.89139132547700",
+      "transformers": [
+        "82T"
+      ],
+      "assets": []
+    },
+    "84-83": {
+      "name": "84-83",
+      "parent_substation": "84-83",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4034134025287900",
+      "longitude": "103.89202957291400",
+      "transformers": [
+        "83T"
+      ],
+      "assets": []
+    },
+    "85-84": {
+      "name": "85-84",
+      "parent_substation": "85-84",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4031435509723800",
+      "longitude": "103.89335799601900",
+      "transformers": [
+        "84T"
+      ],
+      "assets": []
+    },
+    "86-85": {
+      "name": "86-85",
+      "parent_substation": "86-85",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4029676176588400",
+      "longitude": "103.89565515458800",
+      "transformers": [
+        "85T"
+      ],
+      "assets": []
+    },
+    "87-86": {
+      "name": "87-86",
+      "parent_substation": "87-86",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4044655485237400",
+      "longitude": "103.89528751130300",
+      "transformers": [
+        "86T"
+      ],
+      "assets": []
+    },
+    "88-87": {
+      "name": "88-87",
+      "parent_substation": "88-87",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4055547961298900",
+      "longitude": "103.89558290776800",
+      "transformers": [
+        "87T"
+      ],
+      "assets": []
+    },
+    "89-88": {
+      "name": "89-88",
+      "parent_substation": "89-88",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4055004204600300",
+      "longitude": "103.896851119746",
+      "transformers": [
+        "88T"
+      ],
+      "assets": []
+    },
+    "90-89": {
+      "name": "90-89",
+      "parent_substation": "90-89",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4040639374060900",
+      "longitude": "103.8979686462400",
+      "transformers": [
+        "89T"
+      ],
+      "assets": []
+    },
+    "91-90": {
+      "name": "91-90",
+      "parent_substation": "91-90",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4037234272877100",
+      "longitude": "103.89917477148000",
+      "transformers": [
+        "90T"
+      ],
+      "assets": []
+    },
+    "92-91": {
+      "name": "92-91",
+      "parent_substation": "92-91",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.405567175813800",
+      "longitude": "103.89819902201100",
+      "transformers": [
+        "91T"
+      ],
+      "assets": []
+    },
+    "93-92": {
+      "name": "93-92",
+      "parent_substation": "93-92",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4053660235180800",
+      "longitude": "103.89976445835400",
+      "transformers": [
+        "92T"
+      ],
+      "assets": []
+    },
+    "94-93": {
+      "name": "94-93",
+      "parent_substation": "94-93",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4034411145979100",
+      "longitude": "103.90053637953700",
+      "transformers": [
+        "93T"
+      ],
+      "assets": []
+    },
+    "95-94": {
+      "name": "95-94",
+      "parent_substation": "95-94",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4027964909237400",
+      "longitude": "103.90193203049300",
+      "transformers": [
+        "94T"
+      ],
+      "assets": []
+    },
+    "96-95": {
+      "name": "96-95",
+      "parent_substation": "96-95",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.402030579532120",
+      "longitude": "103.90311935727500",
+      "transformers": [
+        "95T"
+      ],
+      "assets": []
+    },
+    "97-96": {
+      "name": "97-96",
+      "parent_substation": "97-96",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4033824879517000",
+      "longitude": "103.90403476034900",
+      "transformers": [
+        "96T"
+      ],
+      "assets": []
+    },
+    "98-97": {
+      "name": "98-97",
+      "parent_substation": "98-97",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.402372944906910",
+      "longitude": "103.90507874190900",
+      "transformers": [
+        "97T"
+      ],
+      "assets": []
+    },
+    "99-98": {
+      "name": "99-98",
+      "parent_substation": "99-98",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4011887888789000",
+      "longitude": "103.90439857193500",
+      "transformers": [
+        "98T"
+      ],
+      "assets": []
+    },
+    "100-99": {
+      "name": "100-99",
+      "parent_substation": "100-99",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4036966165010700",
+      "longitude": "103.90616419432100",
+      "transformers": [
+        "99T"
+      ],
+      "assets": []
+    },
+    "101-100": {
+      "name": "101-100",
+      "parent_substation": "101-100",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4048726451218400",
+      "longitude": "103.90447120850500",
+      "transformers": [
+        "100T"
+      ],
+      "assets": []
+    },
+    "102-101": {
+      "name": "102-101",
+      "parent_substation": "102-101",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.405416544302050",
+      "longitude": "103.90546840736800",
+      "transformers": [
+        "101T"
+      ],
+      "assets": []
+    },
+    "103-102": {
+      "name": "103-102",
+      "parent_substation": "103-102",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4060128187378700",
+      "longitude": "103.90619138843200",
+      "transformers": [
+        "102T"
+      ],
+      "assets": []
+    },
+    "104-103": {
+      "name": "104-103",
+      "parent_substation": "104-103",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4067614073258100",
+      "longitude": "103.90556516317700",
+      "transformers": [
+        "103T"
+      ],
+      "assets": []
+    },
+    "105-104": {
+      "name": "105-104",
+      "parent_substation": "105-104",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4063827186875800",
+      "longitude": "103.90196686960700",
+      "transformers": [
+        "104T"
+      ],
+      "assets": []
+    },
+    "106-105": {
+      "name": "106-105",
+      "parent_substation": "106-105",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4079638436832700",
+      "longitude": "103.899959026632",
+      "transformers": [
+        "105T"
+      ],
+      "assets": []
+    },
+    "107-106": {
+      "name": "107-106",
+      "parent_substation": "107-106",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4076232596836700",
+      "longitude": "103.89569527460700",
+      "transformers": [
+        "106T"
+      ],
+      "assets": []
+    },
+    "108-107": {
+      "name": "108-107",
+      "parent_substation": "108-107",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4068848295150100",
+      "longitude": "103.90000344833600",
+      "transformers": [
+        "107T"
+      ],
+      "assets": []
+    },
+    "109-108": {
+      "name": "109-108",
+      "parent_substation": "109-108",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.405304526356190",
+      "longitude": "103.90246521440900",
+      "transformers": [
+        "108T"
+      ],
+      "assets": []
+    },
+    "110-109": {
+      "name": "110-109",
+      "parent_substation": "110-109",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4092981991530900",
+      "longitude": "103.90069049821600",
+      "transformers": [
+        "109T"
+      ],
+      "assets": []
+    },
+    "111-110": {
+      "name": "111-110",
+      "parent_substation": "111-110",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4103333119803800",
+      "longitude": "103.90143694691600",
+      "transformers": [
+        "110T"
+      ],
+      "assets": []
+    },
+    "112-111": {
+      "name": "112-111",
+      "parent_substation": "112-111",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4100895079161300",
+      "longitude": "103.90593195332100",
+      "transformers": [
+        "111T"
+      ],
+      "assets": []
+    },
+    "113-112": {
+      "name": "113-112",
+      "parent_substation": "113-112",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.411288577157270",
+      "longitude": "103.89750356476700",
+      "transformers": [
+        "112T"
+      ],
+      "assets": []
+    },
+    "114-113": {
+      "name": "114-113",
+      "parent_substation": "114-113",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.410056405249660",
+      "longitude": "103.89831249218500",
+      "transformers": [
+        "113T"
+      ],
+      "assets": []
+    },
+    "115-114": {
+      "name": "115-114",
+      "parent_substation": "115-114",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4109774656823500",
+      "longitude": "103.89815154130300",
+      "transformers": [
+        "114T"
+      ],
+      "assets": []
+    },
+    "116-115": {
+      "name": "116-115",
+      "parent_substation": "116-115",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4117918297800700",
+      "longitude": "103.89919931187100",
+      "transformers": [
+        "115T"
+      ],
+      "assets": []
+    },
+    "117-116": {
+      "name": "117-116",
+      "parent_substation": "117-116",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4129147923264800",
+      "longitude": "103.8983917831980",
+      "transformers": [
+        "116T"
+      ],
+      "assets": []
+    },
+    "118-117": {
+      "name": "118-117",
+      "parent_substation": "118-117",
+      "nodeType": "PQ",
+      "nominalVoltage_kV": "1",
+      "nominalVoltage_deg": "1",
+      "status": true,
+      "latitude": "1.4135139310866900",
+      "longitude": "103.89887239700600",
+      "transformers": [
+        "117T"
+      ],
+      "assets": []
+    }
+  },
+  "cables": {
+    "0": {
+      "destination": "3-2",
+      "name": "0",
+      "origin": "1-1",
+      "status": true,
+      "originLatitude": "1.398482493782120",
+      "originLongitude": "103.90587206730700",
+      "destinationLatitude": "1.3980711070718300",
+      "destinationLongitude": "103.9048320711730"
+    },
+    "1": {
+      "destination": "4-3",
+      "name": "1",
+      "origin": "3-2",
+      "status": true,
+      "originLatitude": "1.3980711070718300",
+      "originLongitude": "103.9048320711730",
+      "destinationLatitude": "1.3969267036355300",
+      "destinationLongitude": "103.90779493784200"
+    },
+    "2": {
+      "destination": "5-4",
+      "name": "2",
+      "origin": "4-3",
+      "status": true,
+      "originLatitude": "1.3969267036355300",
+      "originLongitude": "103.90779493784200",
+      "destinationLatitude": "1.3957748199022000",
+      "destinationLongitude": "103.90628731754700"
+    },
+    "3": {
+      "destination": "6-5",
+      "name": "3",
+      "origin": "5-4",
+      "status": true,
+      "originLatitude": "1.3957748199022000",
+      "originLongitude": "103.90628731754700",
+      "destinationLatitude": "1.3934934900369500",
+      "destinationLongitude": "103.90852443151100"
+    },
+    "4": {
+      "destination": "7-6",
+      "name": "4",
+      "origin": "6-5",
+      "status": true,
+      "originLatitude": "1.3934934900369500",
+      "originLongitude": "103.90852443151100",
+      "destinationLatitude": "1.3954681494353400",
+      "destinationLongitude": "103.90960931956500"
+    },
+    "5": {
+      "destination": "8-7",
+      "name": "5",
+      "origin": "7-6",
+      "status": true,
+      "originLatitude": "1.3954681494353400",
+      "originLongitude": "103.90960931956500",
+      "destinationLatitude": "1.395086681271590",
+      "destinationLongitude": "103.90893594077300"
+    },
+    "6": {
+      "destination": "9-8",
+      "name": "6",
+      "origin": "8-7",
+      "status": true,
+      "originLatitude": "1.395086681271590",
+      "originLongitude": "103.90893594077300",
+      "destinationLatitude": "1.3941891088396500",
+      "destinationLongitude": "103.91101967401100"
+    },
+    "7": {
+      "destination": "10-9",
+      "name": "7",
+      "origin": "9-8",
+      "status": true,
+      "originLatitude": "1.3941891088396500",
+      "originLongitude": "103.91101967401100",
+      "destinationLatitude": "1.3923790034711500",
+      "destinationLongitude": "103.90948212577000"
+    },
+    "8": {
+      "destination": "11-10",
+      "name": "8",
+      "origin": "10-9",
+      "status": true,
+      "originLatitude": "1.3923790034711500",
+      "originLongitude": "103.90948212577000",
+      "destinationLatitude": "1.3901350692435500",
+      "destinationLongitude": "103.91177161365600"
+    },
+    "9": {
+      "destination": "12-11",
+      "name": "9",
+      "origin": "11-10",
+      "status": true,
+      "originLatitude": "1.3901350692435500",
+      "originLongitude": "103.91177161365600",
+      "destinationLatitude": "1.3901350692435500",
+      "destinationLongitude": "103.91177161365600"
+    },
+    "10": {
+      "destination": "13-12",
+      "name": "10",
+      "origin": "12-11",
+      "status": true,
+      "originLatitude": "1.3901350692435500",
+      "originLongitude": "103.91177161365600",
+      "destinationLatitude": "1.3921284309010200",
+      "destinationLongitude": "103.91341016871600"
+    },
+    "11": {
+      "destination": "14-13",
+      "name": "11",
+      "origin": "13-12",
+      "status": true,
+      "originLatitude": "1.3921284309010200",
+      "originLongitude": "103.91341016871600",
+      "destinationLatitude": "1.393037223762280",
+      "destinationLongitude": "103.9124075825150"
+    },
+    "12": {
+      "destination": "15-14",
+      "name": "12",
+      "origin": "14-13",
+      "status": true,
+      "originLatitude": "1.393037223762280",
+      "originLongitude": "103.9124075825150",
+      "destinationLatitude": "1.394263906548440",
+      "destinationLongitude": "103.911034637978"
+    },
+    "13": {
+      "destination": "16-15",
+      "name": "13",
+      "origin": "15-14",
+      "status": true,
+      "originLatitude": "1.394263906548440",
+      "originLongitude": "103.911034637978",
+      "destinationLatitude": "1.3908793076498300",
+      "destinationLongitude": "103.91255722223400"
+    },
+    "14": {
+      "destination": "17-16",
+      "name": "14",
+      "origin": "16-15",
+      "status": true,
+      "originLatitude": "1.3908793076498300",
+      "originLongitude": "103.91255722223400",
+      "destinationLatitude": "1.3926407956246900",
+      "destinationLongitude": "103.91365707426000"
+    },
+    "15": {
+      "destination": "18-17",
+      "name": "15",
+      "origin": "17-16",
+      "status": true,
+      "originLatitude": "1.3926407956246900",
+      "originLongitude": "103.91365707426000",
+      "destinationLatitude": "1.4001990976030400",
+      "destinationLongitude": "103.90613019582600"
+    },
+    "16": {
+      "destination": "19-18",
+      "name": "16",
+      "origin": "18-17",
+      "status": true,
+      "originLatitude": "1.4001990976030400",
+      "originLongitude": "103.90613019582600",
+      "destinationLatitude": "1.4020316361850700",
+      "destinationLongitude": "103.90654544608100"
+    },
+    "17": {
+      "destination": "20-19",
+      "name": "17",
+      "origin": "19-18",
+      "status": true,
+      "originLatitude": "1.4020316361850700",
+      "originLongitude": "103.90654544608100",
+      "destinationLatitude": "1.3994885210326300",
+      "destinationLongitude": "103.90698314229600"
+    },
+    "18": {
+      "destination": "21-20",
+      "name": "18",
+      "origin": "20-19",
+      "status": true,
+      "originLatitude": "1.3994885210326300",
+      "originLongitude": "103.90698314229600",
+      "destinationLatitude": "1.4009769917068500",
+      "destinationLongitude": "103.90817651915400"
+    },
+    "19": {
+      "destination": "22-21",
+      "name": "19",
+      "origin": "21-20",
+      "status": true,
+      "originLatitude": "1.4009769917068500",
+      "originLongitude": "103.90817651915400",
+      "destinationLatitude": "1.3999747050251200",
+      "destinationLongitude": "103.90795580055000"
+    },
+    "20": {
+      "destination": "23-22",
+      "name": "20",
+      "origin": "22-21",
+      "status": true,
+      "originLatitude": "1.3999747050251200",
+      "originLongitude": "103.90795580055000",
+      "destinationLatitude": "1.3981720838304500",
+      "destinationLongitude": "103.90869651719400"
+    },
+    "21": {
+      "destination": "24-23",
+      "name": "21",
+      "origin": "23-22",
+      "status": true,
+      "originLatitude": "1.3981720838304500",
+      "originLongitude": "103.90869651719400",
+      "destinationLatitude": "1.3993090068778800",
+      "destinationLongitude": "103.90969536240100"
+    },
+    "22": {
+      "destination": "25-24",
+      "name": "22",
+      "origin": "24-23",
+      "status": true,
+      "originLatitude": "1.3993090068778800",
+      "originLongitude": "103.90969536240100",
+      "destinationLatitude": "1.3967883280454700",
+      "destinationLongitude": "103.91034629522300"
+    },
+    "23": {
+      "destination": "26-25",
+      "name": "23",
+      "origin": "25-24",
+      "status": true,
+      "originLatitude": "1.3967883280454700",
+      "originLongitude": "103.91034629522300",
+      "destinationLatitude": "1.3980150088751800",
+      "destinationLongitude": "103.91245621543800"
+    },
+    "24": {
+      "destination": "27-26",
+      "name": "24",
+      "origin": "26-25",
+      "status": true,
+      "originLatitude": "1.3980150088751800",
+      "originLongitude": "103.91245621543800",
+      "destinationLatitude": "1.3955130280532500",
+      "destinationLongitude": "103.91177535462800"
+    },
+    "25": {
+      "destination": "28-27",
+      "name": "25",
+      "origin": "27-26",
+      "status": true,
+      "originLatitude": "1.3955130280532500",
+      "originLongitude": "103.91177535462800",
+      "destinationLatitude": "1.3968257268246700",
+      "destinationLongitude": "103.913537362467"
+    },
+    "26": {
+      "destination": "29-28",
+      "name": "26",
+      "origin": "28-27",
+      "status": true,
+      "originLatitude": "1.3968257268246700",
+      "originLongitude": "103.913537362467",
+      "destinationLatitude": "1.3964218195884700",
+      "destinationLongitude": "103.912224273823"
+    },
+    "27": {
+      "destination": "30-29",
+      "name": "27",
+      "origin": "29-28",
+      "status": true,
+      "originLatitude": "1.3964218195884700",
+      "originLongitude": "103.912224273823",
+      "destinationLatitude": "1.3946154558074200",
+      "destinationLongitude": "103.9124075824830"
+    },
+    "28": {
+      "destination": "31-30",
+      "name": "28",
+      "origin": "30-29",
+      "status": true,
+      "originLatitude": "1.3946154558074200",
+      "originLongitude": "103.9124075824830",
+      "destinationLatitude": "1.3937814613023500",
+      "destinationLongitude": "103.91440901389200"
+    },
+    "29": {
+      "destination": "32-31",
+      "name": "29",
+      "origin": "31-30",
+      "status": true,
+      "originLatitude": "1.3937814613023500",
+      "originLongitude": "103.91440901389200",
+      "destinationLatitude": "1.3960328717994100",
+      "destinationLongitude": "103.91437534495200"
+    },
+    "30": {
+      "destination": "33-32",
+      "name": "30",
+      "origin": "32-31",
+      "status": true,
+      "originLatitude": "1.3960328717994100",
+      "originLongitude": "103.91437534495200",
+      "destinationLatitude": "1.3950006639319800",
+      "destinationLongitude": "103.91548641995900"
+    },
+    "31": {
+      "destination": "34-33",
+      "name": "31",
+      "origin": "33-32",
+      "status": true,
+      "originLatitude": "1.3950006639319800",
+      "originLongitude": "103.91548641995900",
+      "destinationLatitude": "1.3938450393692000",
+      "destinationLongitude": "103.914633473489"
+    },
+    "32": {
+      "destination": "35-34",
+      "name": "32",
+      "origin": "34-33",
+      "status": true,
+      "originLatitude": "1.3938450393692000",
+      "originLongitude": "103.914633473489",
+      "destinationLatitude": "1.3923453444867300",
+      "destinationLongitude": "103.91518714046400"
+    },
+    "33": {
+      "destination": "36-35",
+      "name": "33",
+      "origin": "35-34",
+      "status": true,
+      "originLatitude": "1.3923453444867300",
+      "originLongitude": "103.91518714046400",
+      "destinationLatitude": "1.394622935552360",
+      "destinationLongitude": "103.91679202658400"
+    },
+    "34": {
+      "destination": "37-36",
+      "name": "34",
+      "origin": "36-35",
+      "status": true,
+      "originLatitude": "1.394622935552360",
+      "originLongitude": "103.91679202658400",
+      "destinationLatitude": "1.4032171756268500",
+      "destinationLongitude": "103.90744328450200"
+    },
+    "35": {
+      "destination": "38-37",
+      "name": "35",
+      "origin": "37-36",
+      "status": true,
+      "originLatitude": "1.4032171756268500",
+      "originLongitude": "103.90744328450200",
+      "destinationLatitude": "1.403882872554600",
+      "destinationLongitude": "103.9080942172670"
+    },
+    "36": {
+      "destination": "39-38",
+      "name": "36",
+      "origin": "38-37",
+      "status": true,
+      "originLatitude": "1.403882872554600",
+      "originLongitude": "103.9080942172670",
+      "destinationLatitude": "1.4046420660105300",
+      "destinationLongitude": "103.9086404022300"
+    },
+    "37": {
+      "destination": "40-39",
+      "name": "37",
+      "origin": "39-38",
+      "status": true,
+      "originLatitude": "1.4046420660105300",
+      "originLongitude": "103.9086404022300",
+      "destinationLatitude": "1.4016202501844400",
+      "destinationLongitude": "103.90911550831800"
+    },
+    "38": {
+      "destination": "41-40",
+      "name": "38",
+      "origin": "40-39",
+      "status": true,
+      "originLatitude": "1.4016202501844400",
+      "originLongitude": "103.90911550831800",
+      "destinationLatitude": "1.4034864462994400",
+      "destinationLongitude": "103.91005449753700"
+    },
+    "39": {
+      "destination": "42-41",
+      "name": "39",
+      "origin": "41-40",
+      "status": true,
+      "originLatitude": "1.4034864462994400",
+      "originLongitude": "103.91005449753700",
+      "destinationLatitude": "1.400752599353370",
+      "destinationLongitude": "103.91004327453500"
+    },
+    "40": {
+      "destination": "43-42",
+      "name": "40",
+      "origin": "42-41",
+      "status": true,
+      "originLatitude": "1.400752599353370",
+      "originLongitude": "103.91004327453500",
+      "destinationLatitude": "1.4025290392334900",
+      "destinationLongitude": "103.91122916928400"
+    },
+    "41": {
+      "destination": "44-43",
+      "name": "41",
+      "origin": "43-42",
+      "status": true,
+      "originLatitude": "1.4025290392334900",
+      "originLongitude": "103.91122916928400",
+      "destinationLatitude": "1.4016015507905200",
+      "destinationLongitude": "103.91250858885700"
+    },
+    "42": {
+      "destination": "45-44",
+      "name": "42",
+      "origin": "44-43",
+      "status": true,
+      "originLatitude": "1.4016015507905200",
+      "originLongitude": "103.91250858885700",
+      "destinationLatitude": "1.4006104841047400",
+      "destinationLongitude": "103.91107204758200"
+    },
+    "43": {
+      "destination": "46-45",
+      "name": "43",
+      "origin": "45-44",
+      "status": true,
+      "originLatitude": "1.4006104841047400",
+      "originLongitude": "103.91107204758200",
+      "destinationLatitude": "1.399256648913990",
+      "destinationLongitude": "103.91262081862200"
+    },
+    "44": {
+      "destination": "47-46",
+      "name": "44",
+      "origin": "46-45",
+      "status": true,
+      "originLatitude": "1.399256648913990",
+      "originLongitude": "103.91262081862200",
+      "destinationLatitude": "1.3999335665961100",
+      "destinationLongitude": "103.91369074259200"
+    },
+    "45": {
+      "destination": "48-47",
+      "name": "45",
+      "origin": "47-46",
+      "status": true,
+      "originLatitude": "1.3999335665961100",
+      "originLongitude": "103.91369074259200",
+      "destinationLatitude": "1.4009956911840600",
+      "destinationLongitude": "103.91343635507400"
+    },
+    "46": {
+      "destination": "49-48",
+      "name": "46",
+      "origin": "48-47",
+      "status": true,
+      "originLatitude": "1.4009956911840600",
+      "originLongitude": "103.91343635507400",
+      "destinationLatitude": "1.3995595789200700",
+      "destinationLongitude": "103.91512728384000"
+    },
+    "47": {
+      "destination": "50-49",
+      "name": "47",
+      "origin": "49-48",
+      "status": true,
+      "originLatitude": "1.3995595789200700",
+      "originLongitude": "103.91512728384000",
+      "destinationLatitude": "1.3987629850363100",
+      "destinationLongitude": "103.91633188355500"
+    },
+    "48": {
+      "destination": "51-50",
+      "name": "48",
+      "origin": "50-49",
+      "status": true,
+      "originLatitude": "1.3987629850363100",
+      "originLongitude": "103.91633188355500",
+      "destinationLatitude": "1.3975176053240900",
+      "destinationLongitude": "103.91563979986800"
+    },
+    "49": {
+      "destination": "52-51",
+      "name": "49",
+      "origin": "51-50",
+      "status": true,
+      "originLatitude": "1.3975176053240900",
+      "originLongitude": "103.91563979986800",
+      "destinationLatitude": "1.3979738706281500",
+      "destinationLongitude": "103.91420325858400"
+    },
+    "50": {
+      "destination": "53-52",
+      "name": "50",
+      "origin": "52-51",
+      "status": true,
+      "originLatitude": "1.3979738706281500",
+      "originLongitude": "103.91420325858400",
+      "destinationLatitude": "1.3979177724382600",
+      "destinationLongitude": "103.91776842481900"
+    },
+    "51": {
+      "destination": "54-53",
+      "name": "51",
+      "origin": "53-52",
+      "status": true,
+      "originLatitude": "1.3979177724382600",
+      "originLongitude": "103.91776842481900",
+      "destinationLatitude": "1.3969566232197700",
+      "destinationLongitude": "103.91934712379600"
+    },
+    "52": {
+      "destination": "55-54",
+      "name": "52",
+      "origin": "54-53",
+      "status": true,
+      "originLatitude": "1.3969566232197700",
+      "originLongitude": "103.91934712379600",
+      "destinationLatitude": "1.406639067105020",
+      "destinationLongitude": "103.90845266918700"
+    },
+    "53": {
+      "destination": "56-55",
+      "name": "53",
+      "origin": "55-54",
+      "status": true,
+      "originLatitude": "1.406639067105020",
+      "originLongitude": "103.90845266918700",
+      "destinationLatitude": "1.4056629476045900",
+      "destinationLongitude": "103.91062069273800"
+    },
+    "54": {
+      "destination": "57-56",
+      "name": "54",
+      "origin": "56-55",
+      "status": true,
+      "originLatitude": "1.4056629476045900",
+      "originLongitude": "103.91062069273800",
+      "destinationLatitude": "1.4040831743841700",
+      "destinationLongitude": "103.91083588913700"
+    },
+    "55": {
+      "destination": "58-57",
+      "name": "55",
+      "origin": "57-56",
+      "status": true,
+      "originLatitude": "1.4040831743841700",
+      "originLongitude": "103.91083588913700",
+      "destinationLatitude": "1.4027313756937100",
+      "destinationLongitude": "103.91262169814000"
+    },
+    "56": {
+      "destination": "59-58",
+      "name": "56",
+      "origin": "58-57",
+      "status": true,
+      "originLatitude": "1.4027313756937100",
+      "originLongitude": "103.91262169814000",
+      "destinationLatitude": "1.401636450303740",
+      "destinationLongitude": "103.91466124620300"
+    },
+    "57": {
+      "destination": "60-59",
+      "name": "57",
+      "origin": "59-58",
+      "status": true,
+      "originLatitude": "1.401636450303740",
+      "originLongitude": "103.91466124620300",
+      "destinationLatitude": "1.4005928992267400",
+      "destinationLongitude": "103.9162639776590"
+    },
+    "58": {
+      "destination": "61-60",
+      "name": "58",
+      "origin": "60-59",
+      "status": true,
+      "originLatitude": "1.4005928992267400",
+      "originLongitude": "103.9162639776590",
+      "destinationLatitude": "1.4001208929043100",
+      "destinationLongitude": "103.91715688217300"
+    },
+    "59": {
+      "destination": "62-61",
+      "name": "59",
+      "origin": "61-60",
+      "status": true,
+      "originLatitude": "1.4001208929043100",
+      "originLongitude": "103.91715688217300",
+      "destinationLatitude": "1.4013892089895500",
+      "destinationLongitude": "103.91684211726000"
+    },
+    "60": {
+      "destination": "63-62",
+      "name": "60",
+      "origin": "62-61",
+      "status": true,
+      "originLatitude": "1.4013892089895500",
+      "originLongitude": "103.91684211726000",
+      "destinationLatitude": "1.399790167305460",
+      "destinationLongitude": "103.91840309420500"
+    },
+    "61": {
+      "destination": "64-63",
+      "name": "61",
+      "origin": "63-62",
+      "status": true,
+      "originLatitude": "1.399790167305460",
+      "originLongitude": "103.91840309420500",
+      "destinationLatitude": "1.3983902021873100",
+      "destinationLongitude": "103.92003473264000"
+    },
+    "62": {
+      "destination": "65-64",
+      "name": "62",
+      "origin": "64-63",
+      "status": true,
+      "originLatitude": "1.3983902021873100",
+      "originLongitude": "103.92003473264000",
+      "destinationLatitude": "1.405841208584190",
+      "destinationLongitude": "103.91337003402300"
+    },
+    "63": {
+      "destination": "66-65",
+      "name": "63",
+      "origin": "65-64",
+      "status": true,
+      "originLatitude": "1.405841208584190",
+      "originLongitude": "103.91337003402300",
+      "destinationLatitude": "1.4039703289780800",
+      "destinationLongitude": "103.9158681650110"
+    },
+    "64": {
+      "destination": "67-66",
+      "name": "64",
+      "origin": "66-65",
+      "status": true,
+      "originLatitude": "1.4039703289780800",
+      "originLongitude": "103.9158681650110",
+      "destinationLatitude": "1.4026483547565300",
+      "destinationLongitude": "103.91747225830600"
+    },
+    "65": {
+      "destination": "68-67",
+      "name": "65",
+      "origin": "67-66",
+      "status": true,
+      "originLatitude": "1.4026483547565300",
+      "originLongitude": "103.91747225830600",
+      "destinationLatitude": "1.4010217506796400",
+      "destinationLongitude": "103.91953055725400"
+    },
+    "66": {
+      "destination": "69-68",
+      "name": "66",
+      "origin": "68-67",
+      "status": true,
+      "originLatitude": "1.4010217506796400",
+      "originLongitude": "103.91953055725400",
+      "destinationLatitude": "1.3996624145993700",
+      "destinationLongitude": "103.92070056795700"
+    },
+    "67": {
+      "destination": "70-69",
+      "name": "67",
+      "origin": "69-68",
+      "status": true,
+      "originLatitude": "1.3996624145993700",
+      "originLongitude": "103.92070056795700",
+      "destinationLatitude": "1.3985157436071000",
+      "destinationLongitude": "103.9225202652100"
+    },
+    "68": {
+      "destination": "71-70",
+      "name": "68",
+      "origin": "70-69",
+      "status": true,
+      "originLatitude": "1.3985157436071000",
+      "originLongitude": "103.9225202652100",
+      "destinationLatitude": "1.399796",
+      "destinationLongitude": "103.903743"
+    },
+    "69": {
+      "destination": "72-71",
+      "name": "69",
+      "origin": "71-70",
+      "status": true,
+      "originLatitude": "1.399796",
+      "originLongitude": "103.903743",
+      "destinationLatitude": "1.398492",
+      "destinationLongitude": "103.903049"
+    },
+    "70": {
+      "destination": "73-72",
+      "name": "70",
+      "origin": "72-71",
+      "status": true,
+      "originLatitude": "1.398492",
+      "originLongitude": "103.903049",
+      "destinationLatitude": "1.3994030864042800",
+      "destinationLongitude": "103.90049925595400"
+    },
+    "71": {
+      "destination": "74-73",
+      "name": "71",
+      "origin": "73-72",
+      "status": true,
+      "originLatitude": "1.3994030864042800",
+      "originLongitude": "103.90049925595400",
+      "destinationLatitude": "1.3994030864042800",
+      "destinationLongitude": "103.90049925595400"
+    },
+    "72": {
+      "destination": "75-74",
+      "name": "72",
+      "origin": "74-73",
+      "status": true,
+      "originLatitude": "1.3994030864042800",
+      "originLongitude": "103.90049925595400",
+      "destinationLatitude": "1.4011854607290400",
+      "destinationLongitude": "103.90149321440200"
+    },
+    "73": {
+      "destination": "76-75",
+      "name": "73",
+      "origin": "75-74",
+      "status": true,
+      "originLatitude": "1.4011854607290400",
+      "originLongitude": "103.90149321440200",
+      "destinationLatitude": "1.4006636247287200",
+      "destinationLongitude": "103.90301117701300"
+    },
+    "74": {
+      "destination": "77-76",
+      "name": "74",
+      "origin": "76-75",
+      "status": true,
+      "originLatitude": "1.4006636247287200",
+      "originLongitude": "103.90301117701300",
+      "destinationLatitude": "1.4000600081772000",
+      "destinationLongitude": "103.89863919439700"
+    },
+    "75": {
+      "destination": "78-77",
+      "name": "75",
+      "origin": "77-76",
+      "status": true,
+      "originLatitude": "1.4000600081772000",
+      "originLongitude": "103.89863919439700",
+      "destinationLatitude": "1.400795336517490",
+      "destinationLongitude": "103.89730386328700"
+    },
+    "76": {
+      "destination": "79-78",
+      "name": "76",
+      "origin": "78-77",
+      "status": true,
+      "originLatitude": "1.400795336517490",
+      "originLongitude": "103.89730386328700",
+      "destinationLatitude": "1.4022207950357300",
+      "destinationLongitude": "103.89750613038900"
+    },
+    "77": {
+      "destination": "80-79",
+      "name": "77",
+      "origin": "79-78",
+      "status": true,
+      "originLatitude": "1.4022207950357300",
+      "originLongitude": "103.89750613038900",
+      "destinationLatitude": "1.4014759954357600",
+      "destinationLongitude": "103.89789113413500"
+    },
+    "78": {
+      "destination": "81-80",
+      "name": "78",
+      "origin": "80-79",
+      "status": true,
+      "originLatitude": "1.4014759954357600",
+      "originLongitude": "103.89789113413500",
+      "destinationLatitude": "1.4014998071626800",
+      "destinationLongitude": "103.89941011041400"
+    },
+    "79": {
+      "destination": "82-81",
+      "name": "79",
+      "origin": "81-80",
+      "status": true,
+      "originLatitude": "1.4014998071626800",
+      "originLongitude": "103.89941011041400",
+      "destinationLatitude": "1.4012292417869000",
+      "destinationLongitude": "103.89420213294300"
+    },
+    "80": {
+      "destination": "83-82",
+      "name": "80",
+      "origin": "82-81",
+      "status": true,
+      "originLatitude": "1.4012292417869000",
+      "originLongitude": "103.89420213294300",
+      "destinationLatitude": "1.4012728471162400",
+      "destinationLongitude": "103.89139132547700"
+    },
+    "81": {
+      "destination": "84-83",
+      "name": "81",
+      "origin": "83-82",
+      "status": true,
+      "originLatitude": "1.4012728471162400",
+      "originLongitude": "103.89139132547700",
+      "destinationLatitude": "1.4034134025287900",
+      "destinationLongitude": "103.89202957291400"
+    },
+    "82": {
+      "destination": "85-84",
+      "name": "82",
+      "origin": "84-83",
+      "status": true,
+      "originLatitude": "1.4034134025287900",
+      "originLongitude": "103.89202957291400",
+      "destinationLatitude": "1.4031435509723800",
+      "destinationLongitude": "103.89335799601900"
+    },
+    "83": {
+      "destination": "86-85",
+      "name": "83",
+      "origin": "85-84",
+      "status": true,
+      "originLatitude": "1.4031435509723800",
+      "originLongitude": "103.89335799601900",
+      "destinationLatitude": "1.4029676176588400",
+      "destinationLongitude": "103.89565515458800"
+    },
+    "84": {
+      "destination": "87-86",
+      "name": "84",
+      "origin": "86-85",
+      "status": true,
+      "originLatitude": "1.4029676176588400",
+      "originLongitude": "103.89565515458800",
+      "destinationLatitude": "1.4044655485237400",
+      "destinationLongitude": "103.89528751130300"
+    },
+    "85": {
+      "destination": "88-87",
+      "name": "85",
+      "origin": "87-86",
+      "status": true,
+      "originLatitude": "1.4044655485237400",
+      "originLongitude": "103.89528751130300",
+      "destinationLatitude": "1.4055547961298900",
+      "destinationLongitude": "103.89558290776800"
+    },
+    "86": {
+      "destination": "89-88",
+      "name": "86",
+      "origin": "88-87",
+      "status": true,
+      "originLatitude": "1.4055547961298900",
+      "originLongitude": "103.89558290776800",
+      "destinationLatitude": "1.4055004204600300",
+      "destinationLongitude": "103.896851119746"
+    },
+    "87": {
+      "destination": "90-89",
+      "name": "87",
+      "origin": "89-88",
+      "status": true,
+      "originLatitude": "1.4055004204600300",
+      "originLongitude": "103.896851119746",
+      "destinationLatitude": "1.4040639374060900",
+      "destinationLongitude": "103.8979686462400"
+    },
+    "88": {
+      "destination": "91-90",
+      "name": "88",
+      "origin": "90-89",
+      "status": true,
+      "originLatitude": "1.4040639374060900",
+      "originLongitude": "103.8979686462400",
+      "destinationLatitude": "1.4037234272877100",
+      "destinationLongitude": "103.89917477148000"
+    },
+    "89": {
+      "destination": "92-91",
+      "name": "89",
+      "origin": "91-90",
+      "status": true,
+      "originLatitude": "1.4037234272877100",
+      "originLongitude": "103.89917477148000",
+      "destinationLatitude": "1.405567175813800",
+      "destinationLongitude": "103.89819902201100"
+    },
+    "90": {
+      "destination": "93-92",
+      "name": "90",
+      "origin": "92-91",
+      "status": true,
+      "originLatitude": "1.405567175813800",
+      "originLongitude": "103.89819902201100",
+      "destinationLatitude": "1.4053660235180800",
+      "destinationLongitude": "103.89976445835400"
+    },
+    "91": {
+      "destination": "94-93",
+      "name": "91",
+      "origin": "93-92",
+      "status": true,
+      "originLatitude": "1.4053660235180800",
+      "originLongitude": "103.89976445835400",
+      "destinationLatitude": "1.4034411145979100",
+      "destinationLongitude": "103.90053637953700"
+    },
+    "92": {
+      "destination": "95-94",
+      "name": "92",
+      "origin": "94-93",
+      "status": true,
+      "originLatitude": "1.4034411145979100",
+      "originLongitude": "103.90053637953700",
+      "destinationLatitude": "1.4027964909237400",
+      "destinationLongitude": "103.90193203049300"
+    },
+    "93": {
+      "destination": "96-95",
+      "name": "93",
+      "origin": "95-94",
+      "status": true,
+      "originLatitude": "1.4027964909237400",
+      "originLongitude": "103.90193203049300",
+      "destinationLatitude": "1.402030579532120",
+      "destinationLongitude": "103.90311935727500"
+    },
+    "94": {
+      "destination": "97-96",
+      "name": "94",
+      "origin": "96-95",
+      "status": true,
+      "originLatitude": "1.402030579532120",
+      "originLongitude": "103.90311935727500",
+      "destinationLatitude": "1.4033824879517000",
+      "destinationLongitude": "103.90403476034900"
+    },
+    "95": {
+      "destination": "98-97",
+      "name": "95",
+      "origin": "97-96",
+      "status": true,
+      "originLatitude": "1.4033824879517000",
+      "originLongitude": "103.90403476034900",
+      "destinationLatitude": "1.402372944906910",
+      "destinationLongitude": "103.90507874190900"
+    },
+    "96": {
+      "destination": "99-98",
+      "name": "96",
+      "origin": "98-97",
+      "status": true,
+      "originLatitude": "1.402372944906910",
+      "originLongitude": "103.90507874190900",
+      "destinationLatitude": "1.4011887888789000",
+      "destinationLongitude": "103.90439857193500"
+    },
+    "97": {
+      "destination": "100-99",
+      "name": "97",
+      "origin": "99-98",
+      "status": true,
+      "originLatitude": "1.4011887888789000",
+      "originLongitude": "103.90439857193500",
+      "destinationLatitude": "1.4036966165010700",
+      "destinationLongitude": "103.90616419432100"
+    },
+    "98": {
+      "destination": "101-100",
+      "name": "98",
+      "origin": "100-99",
+      "status": true,
+      "originLatitude": "1.4036966165010700",
+      "originLongitude": "103.90616419432100",
+      "destinationLatitude": "1.4048726451218400",
+      "destinationLongitude": "103.90447120850500"
+    },
+    "99": {
+      "destination": "102-101",
+      "name": "99",
+      "origin": "101-100",
+      "status": true,
+      "originLatitude": "1.4048726451218400",
+      "originLongitude": "103.90447120850500",
+      "destinationLatitude": "1.405416544302050",
+      "destinationLongitude": "103.90546840736800"
+    },
+    "100": {
+      "destination": "103-102",
+      "name": "100",
+      "origin": "102-101",
+      "status": true,
+      "originLatitude": "1.405416544302050",
+      "originLongitude": "103.90546840736800",
+      "destinationLatitude": "1.4060128187378700",
+      "destinationLongitude": "103.90619138843200"
+    },
+    "101": {
+      "destination": "104-103",
+      "name": "101",
+      "origin": "103-102",
+      "status": true,
+      "originLatitude": "1.4060128187378700",
+      "originLongitude": "103.90619138843200",
+      "destinationLatitude": "1.4067614073258100",
+      "destinationLongitude": "103.90556516317700"
+    },
+    "102": {
+      "destination": "105-104",
+      "name": "102",
+      "origin": "104-103",
+      "status": true,
+      "originLatitude": "1.4067614073258100",
+      "originLongitude": "103.90556516317700",
+      "destinationLatitude": "1.4063827186875800",
+      "destinationLongitude": "103.90196686960700"
+    },
+    "103": {
+      "destination": "106-105",
+      "name": "103",
+      "origin": "105-104",
+      "status": true,
+      "originLatitude": "1.4063827186875800",
+      "originLongitude": "103.90196686960700",
+      "destinationLatitude": "1.4079638436832700",
+      "destinationLongitude": "103.899959026632"
+    },
+    "104": {
+      "destination": "107-106",
+      "name": "104",
+      "origin": "106-105",
+      "status": true,
+      "originLatitude": "1.4079638436832700",
+      "originLongitude": "103.899959026632",
+      "destinationLatitude": "1.4076232596836700",
+      "destinationLongitude": "103.89569527460700"
+    },
+    "105": {
+      "destination": "108-107",
+      "name": "105",
+      "origin": "107-106",
+      "status": true,
+      "originLatitude": "1.4076232596836700",
+      "originLongitude": "103.89569527460700",
+      "destinationLatitude": "1.4068848295150100",
+      "destinationLongitude": "103.90000344833600"
+    },
+    "106": {
+      "destination": "109-108",
+      "name": "106",
+      "origin": "108-107",
+      "status": true,
+      "originLatitude": "1.4068848295150100",
+      "originLongitude": "103.90000344833600",
+      "destinationLatitude": "1.405304526356190",
+      "destinationLongitude": "103.90246521440900"
+    },
+    "107": {
+      "destination": "110-109",
+      "name": "107",
+      "origin": "109-108",
+      "status": true,
+      "originLatitude": "1.405304526356190",
+      "originLongitude": "103.90246521440900",
+      "destinationLatitude": "1.4092981991530900",
+      "destinationLongitude": "103.90069049821600"
+    },
+    "108": {
+      "destination": "111-110",
+      "name": "108",
+      "origin": "110-109",
+      "status": true,
+      "originLatitude": "1.4092981991530900",
+      "originLongitude": "103.90069049821600",
+      "destinationLatitude": "1.4103333119803800",
+      "destinationLongitude": "103.90143694691600"
+    },
+    "109": {
+      "destination": "112-111",
+      "name": "109",
+      "origin": "111-110",
+      "status": true,
+      "originLatitude": "1.4103333119803800",
+      "originLongitude": "103.90143694691600",
+      "destinationLatitude": "1.4100895079161300",
+      "destinationLongitude": "103.90593195332100"
+    },
+    "110": {
+      "destination": "113-112",
+      "name": "110",
+      "origin": "112-111",
+      "status": true,
+      "originLatitude": "1.4100895079161300",
+      "originLongitude": "103.90593195332100",
+      "destinationLatitude": "1.411288577157270",
+      "destinationLongitude": "103.89750356476700"
+    },
+    "111": {
+      "destination": "114-113",
+      "name": "111",
+      "origin": "113-112",
+      "status": true,
+      "originLatitude": "1.411288577157270",
+      "originLongitude": "103.89750356476700",
+      "destinationLatitude": "1.410056405249660",
+      "destinationLongitude": "103.89831249218500"
+    },
+    "112": {
+      "destination": "115-114",
+      "name": "112",
+      "origin": "114-113",
+      "status": true,
+      "originLatitude": "1.410056405249660",
+      "originLongitude": "103.89831249218500",
+      "destinationLatitude": "1.4109774656823500",
+      "destinationLongitude": "103.89815154130300"
+    },
+    "113": {
+      "destination": "116-115",
+      "name": "113",
+      "origin": "115-114",
+      "status": true,
+      "originLatitude": "1.4109774656823500",
+      "originLongitude": "103.89815154130300",
+      "destinationLatitude": "1.4117918297800700",
+      "destinationLongitude": "103.89919931187100"
+    },
+    "114": {
+      "destination": "117-116",
+      "name": "114",
+      "origin": "116-115",
+      "status": true,
+      "originLatitude": "1.4117918297800700",
+      "originLongitude": "103.89919931187100",
+      "destinationLatitude": "1.4129147923264800",
+      "destinationLongitude": "103.8983917831980"
+    },
+    "115": {
+      "destination": "118-117",
+      "name": "115",
+      "origin": "117-116",
+      "status": true,
+      "originLatitude": "1.4129147923264800",
+      "originLongitude": "103.8983917831980",
+      "destinationLatitude": "1.4135139310866900",
+      "destinationLongitude": "103.89887239700600"
+    }
+  },
+  "transformers": {
+    "1T": {
+      "destination": "1T",
+      "name": "1T",
+      "origin": "1-1",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "2T": {
+      "destination": "2T",
+      "name": "2T",
+      "origin": "3-2",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "3T": {
+      "destination": "3T",
+      "name": "3T",
+      "origin": "4-3",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "4T": {
+      "destination": "4T",
+      "name": "4T",
+      "origin": "5-4",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "5T": {
+      "destination": "5T",
+      "name": "5T",
+      "origin": "6-5",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "6T": {
+      "destination": "6T",
+      "name": "6T",
+      "origin": "7-6",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "7T": {
+      "destination": "7T",
+      "name": "7T",
+      "origin": "8-7",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "8T": {
+      "destination": "8T",
+      "name": "8T",
+      "origin": "9-8",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "9T": {
+      "destination": "9T",
+      "name": "9T",
+      "origin": "10-9",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "10T": {
+      "destination": "10T",
+      "name": "10T",
+      "origin": "11-10",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "11T": {
+      "destination": "11T",
+      "name": "11T",
+      "origin": "12-11",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "12T": {
+      "destination": "12T",
+      "name": "12T",
+      "origin": "13-12",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "13T": {
+      "destination": "13T",
+      "name": "13T",
+      "origin": "14-13",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "14T": {
+      "destination": "14T",
+      "name": "14T",
+      "origin": "15-14",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "15T": {
+      "destination": "15T",
+      "name": "15T",
+      "origin": "16-15",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "16T": {
+      "destination": "16T",
+      "name": "16T",
+      "origin": "17-16",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "17T": {
+      "destination": "17T",
+      "name": "17T",
+      "origin": "18-17",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "18T": {
+      "destination": "18T",
+      "name": "18T",
+      "origin": "19-18",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "19T": {
+      "destination": "19T",
+      "name": "19T",
+      "origin": "20-19",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "20T": {
+      "destination": "20T",
+      "name": "20T",
+      "origin": "21-20",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "21T": {
+      "destination": "21T",
+      "name": "21T",
+      "origin": "22-21",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "22T": {
+      "destination": "22T",
+      "name": "22T",
+      "origin": "23-22",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "23T": {
+      "destination": "23T",
+      "name": "23T",
+      "origin": "24-23",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "24T": {
+      "destination": "24T",
+      "name": "24T",
+      "origin": "25-24",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "25T": {
+      "destination": "25T",
+      "name": "25T",
+      "origin": "26-25",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "26T": {
+      "destination": "26T",
+      "name": "26T",
+      "origin": "27-26",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "27T": {
+      "destination": "27T",
+      "name": "27T",
+      "origin": "28-27",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "28T": {
+      "destination": "28T",
+      "name": "28T",
+      "origin": "29-28",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "29T": {
+      "destination": "29T",
+      "name": "29T",
+      "origin": "30-29",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "30T": {
+      "destination": "30T",
+      "name": "30T",
+      "origin": "31-30",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "31T": {
+      "destination": "31T",
+      "name": "31T",
+      "origin": "32-31",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "32T": {
+      "destination": "32T",
+      "name": "32T",
+      "origin": "33-32",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "33T": {
+      "destination": "33T",
+      "name": "33T",
+      "origin": "34-33",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "34T": {
+      "destination": "34T",
+      "name": "34T",
+      "origin": "35-34",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "35T": {
+      "destination": "35T",
+      "name": "35T",
+      "origin": "36-35",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "36T": {
+      "destination": "36T",
+      "name": "36T",
+      "origin": "37-36",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "37T": {
+      "destination": "37T",
+      "name": "37T",
+      "origin": "38-37",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "38T": {
+      "destination": "38T",
+      "name": "38T",
+      "origin": "39-38",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "39T": {
+      "destination": "39T",
+      "name": "39T",
+      "origin": "40-39",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "40T": {
+      "destination": "40T",
+      "name": "40T",
+      "origin": "41-40",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "41T": {
+      "destination": "41T",
+      "name": "41T",
+      "origin": "42-41",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "42T": {
+      "destination": "42T",
+      "name": "42T",
+      "origin": "43-42",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "43T": {
+      "destination": "43T",
+      "name": "43T",
+      "origin": "44-43",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "44T": {
+      "destination": "44T",
+      "name": "44T",
+      "origin": "45-44",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "45T": {
+      "destination": "45T",
+      "name": "45T",
+      "origin": "46-45",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "46T": {
+      "destination": "46T",
+      "name": "46T",
+      "origin": "47-46",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "47T": {
+      "destination": "47T",
+      "name": "47T",
+      "origin": "48-47",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "48T": {
+      "destination": "48T",
+      "name": "48T",
+      "origin": "49-48",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "49T": {
+      "destination": "49T",
+      "name": "49T",
+      "origin": "50-49",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "50T": {
+      "destination": "50T",
+      "name": "50T",
+      "origin": "51-50",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "51T": {
+      "destination": "51T",
+      "name": "51T",
+      "origin": "52-51",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "52T": {
+      "destination": "52T",
+      "name": "52T",
+      "origin": "53-52",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "53T": {
+      "destination": "53T",
+      "name": "53T",
+      "origin": "54-53",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "54T": {
+      "destination": "54T",
+      "name": "54T",
+      "origin": "55-54",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "55T": {
+      "destination": "55T",
+      "name": "55T",
+      "origin": "56-55",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "56T": {
+      "destination": "56T",
+      "name": "56T",
+      "origin": "57-56",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "57T": {
+      "destination": "57T",
+      "name": "57T",
+      "origin": "58-57",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "58T": {
+      "destination": "58T",
+      "name": "58T",
+      "origin": "59-58",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "59T": {
+      "destination": "59T",
+      "name": "59T",
+      "origin": "60-59",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "60T": {
+      "destination": "60T",
+      "name": "60T",
+      "origin": "61-60",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "61T": {
+      "destination": "61T",
+      "name": "61T",
+      "origin": "62-61",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "62T": {
+      "destination": "62T",
+      "name": "62T",
+      "origin": "63-62",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "63T": {
+      "destination": "63T",
+      "name": "63T",
+      "origin": "64-63",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "64T": {
+      "destination": "64T",
+      "name": "64T",
+      "origin": "65-64",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "65T": {
+      "destination": "65T",
+      "name": "65T",
+      "origin": "66-65",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "66T": {
+      "destination": "66T",
+      "name": "66T",
+      "origin": "67-66",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "67T": {
+      "destination": "67T",
+      "name": "67T",
+      "origin": "68-67",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "68T": {
+      "destination": "68T",
+      "name": "68T",
+      "origin": "69-68",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "69T": {
+      "destination": "69T",
+      "name": "69T",
+      "origin": "70-69",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "70T": {
+      "destination": "70T",
+      "name": "70T",
+      "origin": "71-70",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "71T": {
+      "destination": "71T",
+      "name": "71T",
+      "origin": "72-71",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "72T": {
+      "destination": "72T",
+      "name": "72T",
+      "origin": "73-72",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "73T": {
+      "destination": "73T",
+      "name": "73T",
+      "origin": "74-73",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "74T": {
+      "destination": "74T",
+      "name": "74T",
+      "origin": "75-74",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "75T": {
+      "destination": "75T",
+      "name": "75T",
+      "origin": "76-75",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "76T": {
+      "destination": "76T",
+      "name": "76T",
+      "origin": "77-76",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "77T": {
+      "destination": "77T",
+      "name": "77T",
+      "origin": "78-77",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "78T": {
+      "destination": "78T",
+      "name": "78T",
+      "origin": "79-78",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "79T": {
+      "destination": "79T",
+      "name": "79T",
+      "origin": "80-79",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "80T": {
+      "destination": "80T",
+      "name": "80T",
+      "origin": "81-80",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "81T": {
+      "destination": "81T",
+      "name": "81T",
+      "origin": "82-81",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "82T": {
+      "destination": "82T",
+      "name": "82T",
+      "origin": "83-82",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "83T": {
+      "destination": "83T",
+      "name": "83T",
+      "origin": "84-83",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "84T": {
+      "destination": "84T",
+      "name": "84T",
+      "origin": "85-84",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "85T": {
+      "destination": "85T",
+      "name": "85T",
+      "origin": "86-85",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "86T": {
+      "destination": "86T",
+      "name": "86T",
+      "origin": "87-86",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "87T": {
+      "destination": "87T",
+      "name": "87T",
+      "origin": "88-87",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "88T": {
+      "destination": "88T",
+      "name": "88T",
+      "origin": "89-88",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "89T": {
+      "destination": "89T",
+      "name": "89T",
+      "origin": "90-89",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "90T": {
+      "destination": "90T",
+      "name": "90T",
+      "origin": "91-90",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "91T": {
+      "destination": "91T",
+      "name": "91T",
+      "origin": "92-91",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "92T": {
+      "destination": "92T",
+      "name": "92T",
+      "origin": "93-92",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "93T": {
+      "destination": "93T",
+      "name": "93T",
+      "origin": "94-93",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "94T": {
+      "destination": "94T",
+      "name": "94T",
+      "origin": "95-94",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "95T": {
+      "destination": "95T",
+      "name": "95T",
+      "origin": "96-95",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "96T": {
+      "destination": "96T",
+      "name": "96T",
+      "origin": "97-96",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "97T": {
+      "destination": "97T",
+      "name": "97T",
+      "origin": "98-97",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "98T": {
+      "destination": "98T",
+      "name": "98T",
+      "origin": "99-98",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "99T": {
+      "destination": "99T",
+      "name": "99T",
+      "origin": "100-99",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "100T": {
+      "destination": "100T",
+      "name": "100T",
+      "origin": "101-100",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "101T": {
+      "destination": "101T",
+      "name": "101T",
+      "origin": "102-101",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "102T": {
+      "destination": "102T",
+      "name": "102T",
+      "origin": "103-102",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "103T": {
+      "destination": "103T",
+      "name": "103T",
+      "origin": "104-103",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "104T": {
+      "destination": "104T",
+      "name": "104T",
+      "origin": "105-104",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "105T": {
+      "destination": "105T",
+      "name": "105T",
+      "origin": "106-105",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "106T": {
+      "destination": "106T",
+      "name": "106T",
+      "origin": "107-106",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "107T": {
+      "destination": "107T",
+      "name": "107T",
+      "origin": "108-107",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "108T": {
+      "destination": "108T",
+      "name": "108T",
+      "origin": "109-108",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "109T": {
+      "destination": "109T",
+      "name": "109T",
+      "origin": "110-109",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "110T": {
+      "destination": "110T",
+      "name": "110T",
+      "origin": "111-110",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "111T": {
+      "destination": "111T",
+      "name": "111T",
+      "origin": "112-111",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "112T": {
+      "destination": "112T",
+      "name": "112T",
+      "origin": "113-112",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "113T": {
+      "destination": "113T",
+      "name": "113T",
+      "origin": "114-113",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "114T": {
+      "destination": "114T",
+      "name": "114T",
+      "origin": "115-114",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "115T": {
+      "destination": "115T",
+      "name": "115T",
+      "origin": "116-115",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "116T": {
+      "destination": "116T",
+      "name": "116T",
+      "origin": "117-116",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    },
+    "117T": {
+      "destination": "117T",
+      "name": "117T",
+      "origin": "118-117",
+      "primaryVoltage_kV": "1",
+      "secondaryVoltage_kV": "1",
+      "XHL_percent": "1",
+      "tapSetting": "1",
+      "phaseShift": "1",
+      "rating_MVA": "1",
+      "status": true,
+      "assets": []
+    }
+  },
+  "assets": {},
+  "profiles": {}
+}
