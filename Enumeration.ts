@@ -1,9 +1,52 @@
+export enum NodeType {
+  SL = 100,
+  PV = 200,
+  PQ = 300,
+  NL = 400,
+  UNKNOWN = 0,
+}
+
 export enum AssetType {
   DEMAND = 100,
   GENERATION = 200,
-  BIDIRECTION = 300,
+  BIDIRECTIONAL = 300,
   UNKNOWN = 0,
 }
+
+export enum SimulationType {
+  NONE = 0,
+  RUNNING = 10,
+  SUCCESSFUL = 20,
+  TERMINATED_USER = 31,
+  TERMINATED_TIMEOUT = 32,
+  TERMINATED_SCRIPT = 33,
+  CRASHED = 40,
+}
+
+export const nodeArrayCAT: Map<string, NodeType> = new Map<string, NodeType>([
+  ["SL", NodeType.SL],
+  ["PV", NodeType.PV],
+  ["PQ", NodeType.PQ],
+  ["NL", NodeType.NL],
+  ["UNKNOWN", NodeType.UNKNOWN],
+]);
+
+export const assetArrayCAT: Map<string, AssetType> = new Map<string, AssetType>([
+  ["DEMAND", AssetType.DEMAND],
+  ["GENERATION", AssetType.GENERATION],
+  ["BIDIRECTIONAL", AssetType.BIDIRECTIONAL],
+  ["UNKNOWN", AssetType.UNKNOWN],
+]);
+
+export const simulationArrayCAT: Map<number, SimulationType> = new Map<number, SimulationType>([
+  [0, SimulationType.NONE],
+  [10, SimulationType.RUNNING],
+  [20, SimulationType.SUCCESSFUL],
+  [31, SimulationType.TERMINATED_USER],
+  [32, SimulationType.TERMINATED_TIMEOUT],
+  [33, SimulationType.TERMINATED_SCRIPT],
+  [40, SimulationType.CRASHED],
+]);
 
 //From US Energy Information Adminstration (EIA)
 //https://www.eia.gov/survey/form/eia_860/instructions.pdf
